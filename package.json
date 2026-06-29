@@ -1,0 +1,9 @@
+{
+  "name": "dollardeploy-bun-boilerplate",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun --hot index.ts"
+  }
+}

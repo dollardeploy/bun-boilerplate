@@ -1,0 +1,4 @@
+# Bun configuration. Its presence also marks this repo as a Bun app
+# for DollarDeploy's app-type detection.
+[install]
+exact = false
