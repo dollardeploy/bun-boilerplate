@@ -2,7 +2,7 @@ id: boilerplate-bun
 name: Bun Boilerplate
 intro: A minimal Bun web server boilerplate.
 description: |
-  A tiny, zero-dependency Bun web app that serves a single HTML page with Bun.serve.
+  A tiny Bun web app with Hono routing and a zod-validated JSON API, serving a single HTML page with Bun.serve.
   Fork this repo and start building your own Bun app quickly. See https://bun.sh to learn more.
 logo: https://bun.sh/logo.svg
 requirements:
